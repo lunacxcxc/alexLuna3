@@ -1,0 +1,252 @@
+* {
+    margin: 10px;
+    padding: 0;
+    background: rgb(255, 255, 255);
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 
+        "header "
+        "main"
+        "footer";
+}
+
+header {
+    padding: 18px;
+    background: rgb(240, 229, 229);
+    border-radius: 15px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgb(255, 255, 255);
+
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgb(255, 255, 255);
+}
+
+.marca .logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6ed1ff79, #5972ff);
+}
+
+.marca h1 {
+    margin: 0;
+    font-size: 1.05rem;
+    background: rgb(255, 255, 255);
+}
+
+.nav {
+    display: flex;
+    gap: 14px;
+    background: rgb(248, 248, 248);
+}
+
+.nav a {
+    text-decoration: none;
+    color: rgba(5, 5, 5, 0.7);
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgb(136, 134, 134);
+}
+
+.nav a:hover {
+    color: #544dbd;
+    background: #6ea3f1;
+}
+.compras{
+  background: rgb(255, 255, 255);
+}
+.boton {
+    background: #5c59fd;
+    color: #ffffff;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.boton:hover {
+    background: #4e68a8;
+    color: rgb(1, 20, 44);
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 300px;
+    position: relative;
+    height: 650px;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../img/portadajpg.jpg) no-repeat center center;
+    background-size: cover;
+    border-radius: 15px;
+}
+
+.hero-izq {
+    background: #526b81;
+    color: #ffffff;
+    padding: 28px;
+    position: relative;
+    height: 565px;
+    display: flex;
+    align-items: center;
+    
+}
+
+.panel-izq {
+    width: 350px;
+    height: 450px;
+    background: #fdfdfd00;
+    
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(233, 9, 9, 0.06);
+    padding: 6px 10px;
+    margin: -10px;
+    border-radius: 15pxpx;
+}
+
+.hero-izq h2 {
+    margin: 0 0 20px 0;
+    font-size: 2.5rem;
+    background: transparent;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #ffffff;
+
+}
+
+.hero-izq p {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0 0 30px 0;
+    background: transparent;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.compras-panel {
+    display: flex;
+    gap: 15px;
+    padding: 0;
+    background: transparent;
+    align-items: end;
+    margin: 100px 15px 400px 10px; 
+}
+
+.boton-acento {
+    background: #3878c2;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.boton-acento:hover {
+    background: #5c59ff;
+    transform: translateY(-2px);
+}
+.boton-transparente {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: rgba(255, 255, 255, 0.95);
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.boton-transparente:hover {
+    border-color: rgba(255, 255, 255, 0.6);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.tarjetas img {
+    width: 100%;
+    height: auto;
+    margin: -4px;
+    border-radius: 9px;
+}
+.tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 22px;
+}
+
+.tarjeta {
+    background: #c4c2c2;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(15,23,36,0.08);
+}
+
+.tarjeta-floating {
+    transform: translateY(-24px);
+}
+
+.tarjeta h3 {
+    margin: 0 0 8px 0;
+    background: transparent;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: rgba(15,23,36,0.7);
+    background: transparent;
+}
+.galeria {
+    margin-top: 26px;
+}
+
+.galeria .fila {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+}
+.foto {
+    background: #ffffff;
+    padding: 1px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(15,23,36,0.08);
+}
+
+.foto img {
+    width: auto;
+    height: 200px;
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 10px 0;
+    color: rgba(15,23,36,0.6);
+}
+
+
+.separador {
+    height: 30px;
+    background: rgba(112, 118, 128, 0.06);
+    margin: 28px 0;
+    
+}
